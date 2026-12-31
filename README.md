@@ -2,7 +2,7 @@
 
 A scroll-driven showcase site for **Binary Optics**, an online store for prescription glasses and sunglasses.
 
-**Live:** https://binaryopticsinshowcase.vercel.app/
+**Live:** https://binaryopticsshowroom.vercel.app/
 **Store:** https://binaryoptics.in
 
 ## Highlights
